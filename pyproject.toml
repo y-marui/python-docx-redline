@@ -6,7 +6,7 @@ authors = [{ name = "Yukihiro Marui" }]
 requires-python = ">=3.11"
 dependencies = [
     "typer>=0.29.2",
-    "lxml>=5.0",
+    "lxml>=6.2.1",
 ]
 
 [dependency-groups]
