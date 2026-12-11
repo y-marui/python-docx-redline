@@ -1,3 +1,8 @@
+---
+description: Machine-readable contracts of the docx-redline CLI: the replace-batch pairs file schema, the inspect --json and validate --json output formats, and exit codes. Read it when scripting against the CLI or changing those formats.
+read_when: changing replace-batch, inspect --json, validate --json, or exit-code behavior, or writing tests for them
+---
+
 # Specification
 
 See [README.md](../README.md) for the command reference and human-facing

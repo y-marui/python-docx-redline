@@ -1,3 +1,8 @@
+---
+description: Architecture of docx-redline: module layering (cli, text_ops/comments/cleanup/inspect/validate, package, ooxml), the minimal tracked-replacement editing model across run boundaries, DocxPackage part handling, and known limitations. Read it before changing editing logic or module boundaries.
+read_when: changing text_ops or package handling, adding a module, or checking dependency direction
+---
+
 # Architecture
 
 ## Layers
