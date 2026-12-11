@@ -1,3 +1,8 @@
+---
+description: File-level dependency map of docx-redline: for each module under src/docx_redline, what it imports, exports, and who uses it, plus the PowerPoint comment modules. Read it to find what depends on a file, and update it when it is missing or stale.
+read_when: locating which files import or call a module, or after exploring or changing the code
+---
+
 # File Map
 
 ## File Dependency Map
