@@ -49,6 +49,8 @@ Shell completionを有効にするには `docx-redline --install-completion` を
 | `verify-word` | Microsoft Word（macOS限定）でレイアウト・ページ割りを検証し、フォントを監査する |
 | `export-pdf` | Microsoft Word（macOS限定）経由で `.docx` を PDF に変換する |
 
+各サブコマンドの英語版の詳細リファレンスは [docs/cli-reference.md](docs/cli-reference.md) にある（以下は日本語の正本）。
+
 ### `replace`: exactly one match by default
 
 ```sh

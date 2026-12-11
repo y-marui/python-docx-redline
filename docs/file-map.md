@@ -121,3 +121,8 @@ src/docx_redline/
 
 The existing `DocxPackage` ZIP mechanics are reused without invoking its
 Word-specific discovery methods. Word commands and module paths stay intact.
+
+## Documentation files
+
+- `README.md` / `README-jp.md`: overview, setup, command table
+- `docs/cli-reference.md`: per-command options and examples (split out of README.md)

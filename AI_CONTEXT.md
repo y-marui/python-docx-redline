@@ -22,6 +22,7 @@ AI はタスク開始時に以下の順で参照する:
 - `docs/architecture.md`（モジュール・コンポーネント構造）
 - `docs/file-map.md`（ファイルレベルの依存関係 ※情報が足りない・古い場合は適宜探索し、追記・更新する）
 - `docs/specification.md`（機能仕様・データフロー）
+- `docs/cli-reference.md`（CLI 詳細）
 - `docs/ui-design.md`（UI 設計・コンポーネント仕様）
 - `docs/development-rules.md`（作業前の確認事項・設計とコーディングの規則・Git 運用・タスク別の手順・レビュー観点・make コマンド・pre-commit。コード変更・テスト作成・レビューの前に読む）
 
@@ -93,7 +94,7 @@ cli → (text_ops | comments | cleanup | inspect | validate) → package → oox
 
 `pptx-redline` は本文を変更せず、モダンコメントを文字範囲またはスライド全体に追加する。
 `pptx_cli → pptx_comments / pptx_validate → pptx → package` の依存方向を守る。
-既存の ZIP 読み書きを再利用し、Word コマンドとは独立して扱う。
+既存の ZIP 読み書きを再利用し、Word コマンドと独立させる。
 対応範囲・JSON 入力・制約の正本は README-jp.md、ファイル一覧は docs/file-map.md。
 
 ## Applied Charter Principles
