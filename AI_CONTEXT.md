@@ -20,7 +20,6 @@ AI はタスク開始時に以下の順で参照する:
 必要に応じて以下を参照する（順不同）:
 
 - `docs/architecture.md`（モジュール・コンポーネント構造）
-- `docs/file-map.md`（ファイルレベルの依存関係 ※情報が足りない・古い場合は適宜探索し、追記・更新する）
 - `docs/specification.md`（機能仕様・データフロー）
 - `docs/cli-reference.md`（CLI 詳細）
 - `docs/ui-design.md`（UI 設計・コンポーネント仕様）
@@ -95,7 +94,7 @@ cli → (text_ops | comments | cleanup | inspect | validate) → package → oox
 `pptx-redline` は本文を変更せず、モダンコメントを文字範囲またはスライド全体に追加する。
 `pptx_cli → pptx_comments / pptx_validate → pptx → package` の依存方向を守る。
 既存の ZIP 読み書きを再利用し、Word コマンドと独立させる。
-対応範囲・JSON 入力・制約の正本は README-jp.md、ファイル一覧は docs/file-map.md。
+対応範囲・JSON 入力・制約の正本は README-jp.md。
 
 ## Applied Charter Principles
 
@@ -155,7 +154,6 @@ cli → (text_ops | comments | cleanup | inspect | validate) → package → oox
 
 | 対象 | 役割 | AI の編集 |
 |---|---|---|
-| `docs/file-map.md` | ファイルレベルの依存関係 | **可**（情報が足りない・古い場合は直接追記・更新してよい） |
 | `docs/` のそれ以外（`specification.md`・`architecture.md`・`ui-design.md` 等） | 人間・AI 共用の詳細仕様書 | 更新可。ただし仕様・設計判断の変更は、ユーザーの依頼または提案への承認を経て記述する |
 | `docs/dev-charter/` | 開発憲章（git subtree） | **禁止**（直接編集しない。変更は dev-charter 本体に Issue を立て、`git subtree pull` で取り込む） |
 
